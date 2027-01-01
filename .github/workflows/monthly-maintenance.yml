@@ -1,11 +1,9 @@
 name: Monthly maintenance reminder
 
-# Opens one issue on the 1st of each month from .github/monthly-maintenance.md, as a reminder and as the
+# Opens one issue on manual dispatch from .github/monthly-maintenance.md, as a reminder and as the
 # place where the month's upkeep is recorded. It runs nothing else: the provider check needs the
 # maintainer's own API keys and is only ever started by hand.
 on:
-  schedule:
-    - cron: "0 7 1 * *"
   workflow_dispatch:
 
 permissions:
